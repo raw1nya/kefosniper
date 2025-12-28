@@ -1,2 +1,2 @@
 # kefosniper
-kefo sniper
+#KEFO SİKİMİN BAŞINDAKİ SOĞANI YE OÇ
